@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php artisan *)",
+      "Bash(Get-Content \"d:\\\\CRUD\\\\lendingapp\\\\app\\\\Models\\\\Payment.php\")",
+      "Bash(php -r \"require 'vendor/autoload.php'; echo 'OK';\")"
+    ]
+  }
+}
